@@ -1,0 +1,11 @@
+C:\Users\TAI\Downloads\LTW\QLNhanVien\bin\Debug\QLNhanVien.exe.config
+C:\Users\TAI\Downloads\LTW\QLNhanVien\bin\Debug\QLNhanVien.exe
+C:\Users\TAI\Downloads\LTW\QLNhanVien\bin\Debug\QLNhanVien.pdb
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.csproj.AssemblyReference.cache
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.List_View.resources
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.NhanVien.resources
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.Properties.Resources.resources
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.csproj.GenerateResource.cache
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.csproj.CoreCompileInputs.cache
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.exe
+C:\Users\TAI\Downloads\LTW\QLNhanVien\obj\Debug\QLNhanVien.pdb
